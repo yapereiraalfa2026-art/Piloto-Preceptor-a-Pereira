@@ -1,6 +1,6 @@
 # Síntesis (NotebookLM)
 
-**Pregunta de tu consigna:** ¿Qué acciones de acompañamiento puede impulsar la preceptoría para sostener las trayectorias escolares de los estudiantes de 1.º año y prevenir el abandono?
+**Pregunta de tu consigna:** ¿Qué acciones de acompañamiento puede impulsar la preceptoría para sostener las trayectorias escolares de los estudiantes de 1.º año y prevenir el abandono? 
 
 ## Qué tenés que hacer
 1. Pedile a NotebookLM que arme una **síntesis** orientada a esa pregunta, a partir de las fuentes de tu cuaderno.
